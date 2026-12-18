@@ -1,0 +1,22 @@
+month,month_complete,dimension,key,label,codes,share_pct,share_of,method_version
+2026-11,yes,total,codes_with_result,"Codes with a clear result",505,100,codes_with_result,1.2
+2026-11,yes,total,stores,Stores,178,,,1.2
+2026-11,yes,total,could_not_check,"Could not be checked (not counted)",236,,,1.2
+2026-11,yes,outcome,worked,"Worked: discount applied",305,60,codes_with_result,1.2
+2026-11,yes,outcome,partial,"Worked with conditions",19,4,codes_with_result,1.2
+2026-11,yes,outcome,rejected,"Rejected at checkout",181,36,codes_with_result,1.2
+2026-11,yes,reason,invalid_code,"Code not recognised by the store",167,92,rejected,1.2
+2026-11,yes,reason,already_used,"Single-use code already redeemed",7,4,rejected,1.2
+2026-11,yes,reason,minimum_not_met,"Minimum spend not met",3,2,rejected,1.2
+2026-11,yes,reason,expired,"Code expired",3,2,rejected,1.2
+2026-11,yes,reason,region_locked,"Not valid for US orders",1,1,rejected,1.2
+2026-11,yes,category,software-digital-services,"Software & Digital Services",10,100,category_codes_worked_any,1.2
+2026-11,yes,category,beauty-personal-care,"Beauty & Personal Care",48,92,category_codes_worked_any,1.2
+2026-11,yes,category,sports-outdoors,"Sports & Outdoors",58,78,category_codes_worked_any,1.2
+2026-11,yes,category,food-grocery-beverage,"Food, Grocery & Beverage",29,76,category_codes_worked_any,1.2
+2026-11,yes,category,fashion-apparel,"Fashion & Apparel",64,75,category_codes_worked_any,1.2
+2026-11,yes,category,electronics-technology,"Electronics & Technology",19,68,category_codes_worked_any,1.2
+2026-11,yes,category,health-wellness,"Health & Wellness",54,63,category_codes_worked_any,1.2
+2026-11,yes,category,jewelry-accessories,"Jewelry & Accessories",18,56,category_codes_worked_any,1.2
+2026-11,yes,category,home-furniture-garden,"Home, Furniture & Garden",31,55,category_codes_worked_any,1.2
+2026-11,yes,category,pet-supplies,"Pet Supplies",33,39,category_codes_worked_any,1.2
