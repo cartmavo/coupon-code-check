@@ -1,0 +1,13 @@
+site_name: Coupon Code Check by CartMavo
+site_url: https://coupon-code-check.readthedocs.io/
+site_description: Monthly results of coupon codes tried at real US store checkouts by CartMavo (CC BY 4.0).
+site_author: CartMavo
+repo_url: https://github.com/cartmavo/coupon-code-check
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - How the tests work: methodology.md
+  - Data dictionary: data-dictionary.md
+  - Limits and versions: limits.md
+  - License and citation: cite.md
