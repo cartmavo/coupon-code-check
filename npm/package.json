@@ -1,0 +1,19 @@
+{
+  "name": "coupon-code-check",
+  "version": "1.0.0",
+  "description": "Monthly open data on how many coupon codes work at US online store checkouts. Zero dependencies, with a command line tool.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "bin": { "coupon-code-check": "bin/cli.js" },
+  "files": ["index.js", "index.d.ts", "bin", "data"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["coupon", "promo-code", "open-data", "dataset", "ecommerce", "statistics", "csv"],
+  "homepage": "https://cartmavo.com/reports",
+  "repository": { "type": "git", "url": "git+https://github.com/cartmavo/coupon-code-check.git", "directory": "npm" },
+  "bugs": { "email": "contact@cartmavo.com" },
+  "author": "CartMavo <contact@cartmavo.com> (https://cartmavo.com)",
+  "license": "MIT"
+}
